@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["magpath"]
+
+[project]
+name = "magpath"
+version = "0.0.1"
+authors = [
+  { name = "Lennart Grimm" }
+]
+description = "A simple model of Earth's magnetosphere and charged-particle trajectories."
+readme = "README.md"
+requires-python = ">=3.7"
+dependencies = [
+  "numpy"
+]
